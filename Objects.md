@@ -31,7 +31,7 @@ Not all of them are required and most won't affect you.
 
 * **(File name)Attribute.byml:** Contains material codes for the collision.
 
-* **InitExecutor.byml:** Unused, has categories for the object for debug purposes.
+* **InitExecutor.byml:** Required, unknown purpose.
 
 * **InitDebug.byml:** Unused, has a 'Node Name' for debug purposes.
 

@@ -8,4 +8,4 @@
 
 **Modding**
 * **Stages**
-* * [**Creating the Model**](https://github.com/GRAnimated/SMO-Modding/wiki/Stages---Creating-the-Model)
+* * [**Creating the Model**](https://github.com/GRAnimated/SMO-Modding/wiki/Creating-the-Model)
